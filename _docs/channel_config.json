@@ -1,0 +1,44 @@
+{
+  "channel": "Before Modern",
+  "niche": "Ancient human survival + body horror + taboo",
+  "format": "Zenn/Axen stick-figure explainer (hybrid image pipeline)",
+  "video_enabled": true,
+  "voice": "kokoro:am_michael@1.0x",
+  "voice_note": "am_michael @1.0x is the Before Modern voice. Confirmed from Video #2 (generate_full_tts.py -> tooth_abscess_full.wav). af_bella = Human Echo, em_alex = wrong earlier guess.",
+  "root": "D:/Before Modern",
+  "video_length_min": 7,
+  "image_prompt_batch_size": 20,
+  "videos_live": 2,
+  "layout": {
+    "docs": "_docs/  (WORKFLOW, README, CONTENT_PIPELINE, DECISIONS, TASKS, SESSIONS, ANALYTICS, 30-Day-Upload-Planner, channel_config.json)",
+    "tools": "_tools/ (gen_scene.py, gen_diagram.py)",
+    "references": "references/ (competitors.md)",
+    "videos": "videos/NN - <Name>/ per video",
+    "archive": "_archive/"
+  },
+  "generators": {
+    "scenes": "_tools/gen_scene.py (FLUX via free Pollinations, 1024x576, resume-safe, retry/backoff)",
+    "diagrams": "_tools/gen_diagram.py (Pillow, deterministic, instant, consistent palette)"
+  },
+  "palette": {
+    "darkblue": "#2b4a7a",
+    "cream": "#f5e8d5",
+    "red": "#dc2828",
+    "orange": "#e68c32",
+    "tan": "#d2b48c"
+  },
+  "brand_thumbnail_palette": {
+    "charcoal": "#1A1A1A",
+    "ember": "#F27B2B",
+    "cream": "#F5EBE0"
+  },
+  "chat_commands": {
+    "scene": "!img scene <description>  -> runs the FLUX scene generator",
+    "diagram": "!img diagram <text> [bg]  -> runs the Pillow diagram generator"
+  },
+  "publish_gates": ["script_review", "fact_check", "thumbnail"],
+  "source_docs": ["_docs/README.md", "_tools/gen_scene.py", "_tools/gen_diagram.py"],
+  "created_by": "channel-pipeline skill bootstrap",
+  "created": "2026-07-10",
+  "updated": "2026-07-12"
+}
